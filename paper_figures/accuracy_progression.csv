@@ -1,0 +1,7 @@
+step,accuracy_pct,strict_accuracy_pct
+v6 baseline (raw HW peaks),86.6,83.4
++ peak position refinement,89.73,86.91
++ RR from refined peaks,93.46,90.52
+"+ dedupe, T-wave reject, searchback",94.54,92.97
+INT8 bit-exact,94.6,92.95
+Patient-adaptive model (board),97.05,95.48
