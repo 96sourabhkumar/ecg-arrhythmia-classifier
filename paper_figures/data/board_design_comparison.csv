@@ -1,0 +1,4 @@
+design,LUTs,FFs,BRAM_tiles,DSPs,WNS_ns,WHS_ns
+128-sample design (board),4144.0,4030.0,4.5,1.0,6.803,0.045
+v6 (board),6095.0,4522.0,4.5,2.0,5.337,0.036
+Released v7 (board),6146.0,4560.0,4.5,2.0,5.478,0.024
