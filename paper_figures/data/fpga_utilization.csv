@@ -1,0 +1,7 @@
+resource,used,available,percent
+Slice LUTs,6146.0,53200.0,11.55
+LUT as logic,3993.0,53200.0,7.51
+LUT as memory,2153.0,17400.0,12.37
+Flip-flops,4560.0,106400.0,4.29
+Block RAM tiles,4.5,140.0,3.21
+DSP48E1 slices,2.0,220.0,0.91
