@@ -1,0 +1,11 @@
+protocol,class,sensitivity_pct,f1,n_true
+patient_adaptive,N,98.08,0.985,36280
+patient_adaptive,S,81.25,0.8151,1595
+patient_adaptive,V,94.04,0.9374,2652
+patient_adaptive,F,84.51,0.5461,284
+patient_adaptive,Q,0.0,0.0,5
+inter_patient,N,97.6,0.9716,43404
+inter_patient,S,61.4,0.6493,1824
+inter_patient,V,84.01,0.8261,3177
+inter_patient,F,1.82,0.0297,384
+inter_patient,Q,0.0,0.0,5
