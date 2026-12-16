@@ -1,0 +1,8 @@
+item,watts
+total_on_chip,1.418
+dynamic,1.283
+device_static,0.135
+PS7,1.256
+ECG_accelerator,0.025
+AXI_interconnect,0.002
+junction_temp_C,41.4
