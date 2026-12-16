@@ -1,0 +1,11 @@
+quantity,value,how_obtained
+"On-board accuracy, patient-adaptive test (minutes 5-30)","97.05% (39,613/40,816 beats)",measured on the FPGA
+"On-board accuracy, whole records","97.41% (47,530/48,794)",measured on the FPGA (includes adaptation minutes)
+"Strict accuracy / macro-F1, patient-adaptive",95.48% / 0.821,INT8 reference (= board)
+"Accuracy, inter-patient (DS1 -> DS2)","94.60% (strict 92.95%, macro-F1 0.619)",INT8 software; not run on the board
+Board beats bit-exact with the reference model,"49,027 / 49,027, 22/22 records",measured on the FPGA
+CNN latency per beat,12.196 ms simulated; 12.68 ms board mean,RTL simulation / measured
+Clock; worst negative / hold slack,50 MHz; +5.478 ns / +0.024 ns,Vivado post-route
+LUTs / FFs / BRAM / DSP,"6,146 / 4,560 / 4.5 / 2",Vivado post-route
+Power: total on-chip / PS7 / accelerator,1.418 W / 1.256 W / 0.025 W,Vivado estimate (Medium)
+Model size,"8,101 parameters (7,728 weights + 165 biases stored)",design
